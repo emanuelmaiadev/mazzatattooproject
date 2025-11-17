@@ -30,7 +30,7 @@ export const siteData = {
   studio: {
     name: "Tattoo Rock Club",
     address: {
-      street: "Rua Artut Temoteo, 231",
+      street: "Rua Artur Temoteo, 231",
       neighborhood: "Fátima",
       city: "Fortaleza",
       state: "CE",
